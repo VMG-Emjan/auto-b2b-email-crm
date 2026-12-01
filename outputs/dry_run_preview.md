@@ -85,7 +85,7 @@ This is a one-off message sent as part of a small pilot. Reply "unsubscribe" and
 ```
 
 ## Draft 5: Test Internal (Emircan Test, QA)
-- **To:** emircan2001201051@gmail.com
+- **To:** qa-inbox@example.com
 - **Sendable (allowlist):** YES (in allowlist)
 - **Subject:** Test Internal — a fix for needs to verify the
 
