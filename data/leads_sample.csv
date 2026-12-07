@@ -3,4 +3,4 @@ Acme Robotics,Jane Doe,Head of Operations,jane.doe@example.com,manual order trac
 Northwind Media,Tom Fields,Marketing Director,tom.fields@example.com,podcast episodes take 3 days to repurpose into clips,AI clip pipeline that turns one episode into 15 shorts overnight
 BlueFin Logistics,Sara Kim,COO,sara.kim@example.com,invoice follow-ups slip through the cracks,automated invoice reminders with payment status tracking
 Vertex Consulting,Ali Demir,Founder,ali.demir@example.com,lead research is done by hand in spreadsheets,scraper + enrichment agent that fills the CRM automatically
-Test Internal,Emircan Test,QA,qa-inbox@example.com,needs to verify the pipeline end to end,live proof email sent by the agent itself
+Test Internal,Test Contact,QA,qa-inbox@example.com,needs to verify the pipeline end to end,live proof email sent by the agent itself

@@ -6,6 +6,8 @@ from src.safety import soften
 
 LEADS_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "leads_sample.csv")
 
+DEFAULT_SENDER_NAME = "Your Name"
+
 SUBJECT_TEMPLATE = "{company} — a fix for {pain_short}"
 
 BODY_TEMPLATE = """Hi {first_name},
@@ -17,7 +19,7 @@ We build small automation agents for exactly this. For you that would mean {offe
 If that sounds relevant, I'd be glad to show a 10-minute demo. If not, no follow-up — just reply "not interested" and I won't contact you again.
 
 Best regards,
-Emircan
+{sender_name}
 --
 This is a one-off message sent as part of a small pilot. Reply "unsubscribe" and you will never hear from me again.
 """
@@ -43,6 +45,7 @@ def generate_draft(lead: dict) -> dict:
         company=lead["company"],
         pain_point=lead["pain_point"],
         offer_angle=lead["offer_angle"],
+        sender_name=os.environ.get("SENDER_NAME", "").strip() or DEFAULT_SENDER_NAME,
     )
     return {
         "to": lead["email"].strip(),

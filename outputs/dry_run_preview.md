@@ -15,7 +15,7 @@ We build small automation agents for exactly this. For you that would mean workf
 If that sounds relevant, I'd be glad to show a 10-minute demo. If not, no follow-up — just reply "not interested" and I won't contact you again.
 
 Best regards,
-Emircan
+Your Name
 --
 This is a one-off message sent as part of a small pilot. Reply "unsubscribe" and you will never hear from me again.
 
@@ -36,7 +36,7 @@ We build small automation agents for exactly this. For you that would mean AI cl
 If that sounds relevant, I'd be glad to show a 10-minute demo. If not, no follow-up — just reply "not interested" and I won't contact you again.
 
 Best regards,
-Emircan
+Your Name
 --
 This is a one-off message sent as part of a small pilot. Reply "unsubscribe" and you will never hear from me again.
 
@@ -57,7 +57,7 @@ We build small automation agents for exactly this. For you that would mean autom
 If that sounds relevant, I'd be glad to show a 10-minute demo. If not, no follow-up — just reply "not interested" and I won't contact you again.
 
 Best regards,
-Emircan
+Your Name
 --
 This is a one-off message sent as part of a small pilot. Reply "unsubscribe" and you will never hear from me again.
 
@@ -78,19 +78,19 @@ We build small automation agents for exactly this. For you that would mean scrap
 If that sounds relevant, I'd be glad to show a 10-minute demo. If not, no follow-up — just reply "not interested" and I won't contact you again.
 
 Best regards,
-Emircan
+Your Name
 --
 This is a one-off message sent as part of a small pilot. Reply "unsubscribe" and you will never hear from me again.
 
 ```
 
-## Draft 5: Test Internal (Emircan Test, QA)
+## Draft 5: Test Internal (Test Contact, QA)
 - **To:** qa-inbox@example.com
-- **Sendable (allowlist):** YES (in allowlist)
+- **Sendable (allowlist):** no
 - **Subject:** Test Internal — a fix for needs to verify the
 
 ```
-Hi Emircan,
+Hi Test,
 
 I noticed Test Internal likely deals with a common problem: needs to verify the pipeline end to end.
 
@@ -99,7 +99,7 @@ We build small automation agents for exactly this. For you that would mean live 
 If that sounds relevant, I'd be glad to show a 10-minute demo. If not, no follow-up — just reply "not interested" and I won't contact you again.
 
 Best regards,
-Emircan
+Your Name
 --
 This is a one-off message sent as part of a small pilot. Reply "unsubscribe" and you will never hear from me again.
 

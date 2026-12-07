@@ -7,6 +7,7 @@
 ```
 copy .env.example .env
 # fill in SMTP_USER, SMTP_PASSWORD (Gmail App Password), TEST_RECIPIENTS
+# optional: SENDER_NAME — the name in the e-mail signature (default "Your Name")
 ```
 
 No `pip install` needed — stdlib only.
